@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lite Recorder</string>
+    <string name="tile_label">Rekam layar</string>
+    <string name="sc_record">Mulai merekam</string>
+    <string name="sc_library">Rekaman saya</string>
+</resources>

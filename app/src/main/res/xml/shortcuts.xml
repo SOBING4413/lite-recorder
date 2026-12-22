@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="record"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_record"
+        android:shortcutShortLabel="@string/sc_record">
+        <intent
+            android:action="com.lite.screenrecorder.QUICK_START"
+            android:targetClass="com.lite.screenrecorder.MainActivity"
+            android:targetPackage="com.lite.screenrecorder" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="library"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_library"
+        android:shortcutShortLabel="@string/sc_library">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.lite.screenrecorder.LibraryActivity"
+            android:targetPackage="com.lite.screenrecorder" />
+    </shortcut>
+</shortcuts>
